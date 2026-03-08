@@ -1,0 +1,41 @@
+{
+  "skill_name": "posthog",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Show me the top 10 events in PostHog from the last 7 days",
+      "expected_output": "Runs a HogQL query using posthog_query.py to fetch top events grouped by event name, displays results in table format",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "How many daily active users have we had over the past month?",
+      "expected_output": "Runs a HogQL query counting distinct person_id per day for the last 30 days, shows DAU trend",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Create a feature flag called new-checkout-flow with 25% rollout",
+      "expected_output": "Uses posthog_api.py to POST a new feature flag with key new-checkout-flow, rollout_percentage 25, returns the created flag details",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "What are our top traffic sources? Where are users coming from?",
+      "expected_output": "Runs a HogQL query on $referring_domain for $pageview events, shows referrer breakdown with visit counts",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "List all our feature flags and their status",
+      "expected_output": "Uses posthog_api.py with GET method to fetch feature_flags/ endpoint, displays list of flags with active status",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Show me a funnel analysis from pageview to signup to purchase for the last 30 days",
+      "expected_output": "Runs a HogQL query counting distinct users at each funnel step, calculates conversion rates between steps",
+      "files": []
+    }
+  ]
+}

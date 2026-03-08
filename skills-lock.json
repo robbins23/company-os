@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "posthog": {
+      "source": "robbins23/company-os",
+      "sourceType": "github",
+      "computedHash": "b9ff3788a666bab1b68015ce70c3a3f7af16bddaee18e9a1357807f9958053c4"
+    }
+  }
+}
